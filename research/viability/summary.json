@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "scenarios": 24,
+  "reference_pairs": 43,
+  "failing_instances": 32,
+  "collection_errors": 1,
+  "summary": {
+    "coverage": {
+      "selected": 86,
+      "reference_tests": 161,
+      "missed_affected": 6,
+      "missed_failures": 2,
+      "missed_errors": 0,
+      "fallbacks": 8,
+      "selection_seconds": 33.970455005,
+      "execution_seconds": 26.181668413
+    },
+    "static": {
+      "selected": 34,
+      "reference_tests": 161,
+      "missed_affected": 14,
+      "missed_failures": 12,
+      "missed_errors": 0,
+      "fallbacks": 1,
+      "selection_seconds": 33.766472335,
+      "execution_seconds": 14.631885968
+    },
+    "hybrid": {
+      "selected": 136,
+      "reference_tests": 161,
+      "missed_affected": 0,
+      "missed_failures": 0,
+      "missed_errors": 0,
+      "fallbacks": 19,
+      "selection_seconds": 32.958496093,
+      "execution_seconds": 28.544834616
+    },
+    "full": {
+      "selected": 161,
+      "reference_tests": 161,
+      "missed_affected": 0,
+      "missed_failures": 0,
+      "missed_errors": 0,
+      "selection_seconds": 0,
+      "execution_seconds": 28.341984594
+    }
+  },
+  "indexes": {
+    "commerce": {
+      "tests": 8,
+      "index_seconds": 1.516869443,
+      "metadata_bytes": 2462
+    },
+    "service": {
+      "tests": 6,
+      "index_seconds": 1.476906951,
+      "metadata_bytes": 1924
+    },
+    "plugins": {
+      "tests": 6,
+      "index_seconds": 1.399297083,
+      "metadata_bytes": 1967
+    }
+  },
+  "refresh_seconds": 9.300389591,
+  "wall_seconds": 246.537948398,
+  "unit_tests_passed": 13
+}
